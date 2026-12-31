@@ -1,0 +1,3 @@
+//password: Misha@0829200
+const SUPABASE_URL = 'https://hbpsvcmioplbbwqqgeng.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_rvTYmQvG96USLqZWEMmWbA_9zpibf-B';

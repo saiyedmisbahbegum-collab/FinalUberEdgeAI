@@ -1,0 +1,325 @@
+.DriverInfo-Shell {
+  background: #faf6eb;
+  border: 1px solid #e6dec8;
+  border-radius: 18px;
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-shadow: 0 4px 16px rgba(31, 36, 20, 0.04);
+}
+
+/* Header Row */
+.DriverInfo-HeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.DriverInfo-LeftGroup {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.DriverInfo-Avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e6dec8;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.DriverInfo-AvatarLetter {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #3d4b22;
+  color: #faf6eb;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.DriverInfo-Meta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.DriverInfo-TitleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.DriverInfo-Name {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: #1f2414;
+}
+
+.DriverInfo-StatusBadge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #e4eed4;
+  color: #3d5a1c;
+}
+
+.DriverInfo-StatusBadge.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.DriverInfo-StatusBadge.rejected,
+.DriverInfo-StatusBadge.suspended {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.DriverInfo-MetaLine {
+  margin: 0;
+  font-size: 13px;
+  color: #5b5a4e;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.DriverInfo-ActionsWrap {
+  position: relative;
+}
+
+.DriverInfo-ActionsBtn {
+  background: #f6c344;
+  color: #1f2414;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.DriverInfo-ActionsBtn:hover {
+  background: #eab308;
+}
+
+.DriverInfo-ActionsBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.DriverInfo-DropdownMenu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 185px;
+  background: #ffffff;
+  border: 1px solid #e6dec8;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 10px 24px rgba(31, 36, 20, 0.12);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.DriverInfo-DropdownItem {
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f2414;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.DriverInfo-DropdownItem:hover {
+  background: #faf6eb;
+}
+
+.DriverInfo-DropdownItem.approve {
+  color: #2f5e1e;
+}
+
+.DriverInfo-DropdownItem.reject {
+  color: #b91c1c;
+}
+
+.DriverInfo-RejectPanel {
+  background: #fff8f6;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.DriverInfo-RejectLabel {
+  font-size: 12px;
+  font-weight: 700;
+  color: #991b1b;
+}
+
+.DriverInfo-RejectRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.DriverInfo-RejectInput {
+  flex: 1;
+  min-width: 220px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+  font-size: 13px;
+}
+
+.DriverInfo-ConfirmRejectBtn {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.DriverInfo-ConfirmRejectBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Pill Tab Bar */
+.DriverInfo-TabBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e6dec8;
+}
+
+.DriverInfo-TabPill {
+  background: #f1ead8;
+  color: #4b4f3e;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.DriverInfo-TabPill:hover {
+  background: #e5dcc4;
+}
+
+.DriverInfo-TabPill.active {
+  background: #3d4b22;
+  color: #faf6eb;
+}
+
+.DriverInfo-ProfileGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 40px;
+  padding-top: 4px;
+   text-align: left;
+}
+
+@media (max-width: 720px) {
+  .DriverInfo-ProfileGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.DriverInfo-InfoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.DriverInfo-InfoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.DriverInfo-InfoIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #f1ead8;
+  color: #3d4b22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.DriverInfo-InfoText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.DriverInfo-InfoLabel {
+  font-size: 12px;
+  color: #7c7a6b;
+  font-weight: 500;
+}
+
+.DriverInfo-InfoValue {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2414;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.DriverInfo-Star {
+  color: #eab308;
+}
+
+.DriverInfo-DotOnline {
+  color: #16a34a;
+}
+
+.DriverInfo-DotOffline {
+  color: #9ca3af;
+}
+
+.DriverInfo-EmptyTab {
+  padding: 28px 16px;
+  text-align: center;
+  color: #6b6a5e;
+  font-size: 14px;
+}

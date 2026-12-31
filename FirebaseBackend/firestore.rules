@@ -1,0 +1,45 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+
+      // Users can read only their own profile.
+      allow read: if isOwner(userId);
+
+      // Customers can create their own customer profile.
+      allow create: if isOwner(userId)
+        && request.resource.data.role == 'customer'
+        && request.resource.data.authProvider in ['google', 'phone']
+        && request.resource.data.accountStatus == 'pending';
+
+      // Users can update basic profile information only.
+      // They cannot change their role or account status.
+      allow update: if isOwner(userId)
+        && request.resource.data.diff(resource.data)
+          .affectedKeys()
+          .hasOnly([
+            'firstName',
+            'lastName',
+            'email',
+            'photoURL',
+            'updatedAt'
+          ]);
+
+      // Users cannot delete their own profiles.
+      allow delete: if false;
+    }
+
+    // All other collections are denied until explicitly configured.
+  }
+}

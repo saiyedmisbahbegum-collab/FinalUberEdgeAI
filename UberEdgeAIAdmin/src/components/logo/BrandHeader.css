@@ -1,0 +1,71 @@
+.BrandHeader-Container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 15px;
+  text-align: center;
+}
+
+.Logo-Image {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.TitleText {
+  color: var(--color-textPrimary, #ebe3cd);
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+
+.Subtitle-Row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.SubtitleText {
+  color: var(--color-textPrimary, #ebe3cd);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+}
+
+.Header-Indicator {
+  display: inline-block;
+  height: 2px;
+  width: 32px;
+  margin: 0 10px;
+  background-color: var(--color-primary, #F3B749);
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .Logo-Image {
+    width: 56px;
+    height: 56px;
+  }
+
+  .TitleText {
+    font-size: 22px;
+    margin-top: 8px;
+  }
+
+  .SubtitleText {
+    font-size: 13px;
+  }
+
+  .Header-Indicator {
+    width: 24px;
+    margin: 0 8px;
+  }
+}

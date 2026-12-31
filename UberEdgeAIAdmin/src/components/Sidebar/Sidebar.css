@@ -1,0 +1,251 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Hamburger Toggle Button */
+.hamburger-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid #e2d9c5;
+  background-color: #f4efe4;
+  color: var(--color-surface, #241E0B);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hamburger-btn:hover {
+  background-color: #ebe3d1;
+  border-color: #c89328;
+}
+
+/* Sidebar Container */
+.admin-sidebar {
+  width: 255px;
+  height: 100dvh;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.35rem 0.9rem;
+  background: linear-gradient(
+    180deg,
+    var(--color-tabBar, #2E2710) 0%,
+    var(--color-surface, #241E0B) 45%,
+    var(--color-background, #171306) 100%
+  );
+  border-right: 1px solid rgba(230, 182, 76, 0.14);
+  transition: width 0.25s ease, padding 0.25s ease, transform 0.25s ease;
+  overflow: hidden;
+  z-index: 30;
+}
+
+.admin-sidebar.collapsed {
+  width: 76px;
+  padding: 1.35rem 0.65rem;
+}
+
+.admin-sidebar.collapsed .brand-text-group,
+.admin-sidebar.collapsed .nav-label,
+.admin-sidebar.collapsed .sidebar-close-btn {
+  display: none;
+}
+
+.admin-sidebar.collapsed .sidebar-header {
+  justify-content: center;
+}
+
+.admin-sidebar.collapsed .nav-item,
+.admin-sidebar.collapsed .logout-btn {
+  justify-content: center;
+  padding: 0.75rem;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.20rem 1.35rem 0.20rem;
+  border-bottom: 1px solid rgba(235, 227, 205, 0.1);
+}
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.30rem;
+  white-space: nowrap;
+}
+.brand-square {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.brand-text-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.brand-wordmark {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-textPrimary, #ebe3cd);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.brand-wordmark .gold-word {
+  color: var(--color-primary, #e6b64c);
+}
+
+.brand-subtitle {
+  margin: 2px 0 0;
+  font-size: 0.7rem;
+  color: var(--color-textSecondary, rgba(235, 227, 205, 0.72));
+  line-height: 1.2;
+}
+
+.sidebar-close-btn {
+  display: none;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-textPrimary, #ebe3cd);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Navigation List */
+.sidebar-nav {
+  flex: 1;
+  margin-top: 1.15rem;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border: none;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--color-textSecondary, rgba(235, 227, 205, 0.78));
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: rgba(230, 182, 76, 0.12);
+  color: var(--color-textPrimary, #ebe3cd);
+}
+
+/* Gold Active Pill */
+.nav-item.active {
+  background: linear-gradient(180deg, #f5c84c 0%, #d99b26 100%);
+  color: var(--color-surface, #241E0B);
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(217, 155, 38, 0.28);
+}
+
+/* Material UI Icon Sizing */
+.nav-icon {
+  font-size: 1.15rem !important;
+  flex-shrink: 0;
+}
+
+/* Footer Logout */
+.sidebar-footer {
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(235, 227, 205, 0.1);
+}
+
+.logout-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border: none;
+  border-radius: 11px;
+  background: transparent;
+  color: #f87171;
+  font-size: 0.92rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: rgba(248, 113, 113, 0.12);
+}
+
+/* Mobile Drawer Behavior */
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 12, 3, 0.55);
+    z-index: 25;
+  }
+
+  .admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 255px;
+    transform: translateX(-100%);
+  }
+
+  .admin-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .admin-sidebar.collapsed {
+    width: 255px;
+    transform: translateX(-100%);
+  }
+
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
+}

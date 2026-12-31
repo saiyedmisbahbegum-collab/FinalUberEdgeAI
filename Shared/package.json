@@ -1,0 +1,70 @@
+{
+  "name": "@uberedgeai/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./hooks/*": "./src/hooks/*.js",
+    
+    "./theme/colors": "./src/theme/colors.js",
+    "./firebase/native": "./src/firebase/native.js",
+    "./firebase/web": "./src/firebase/web.js",
+   
+    "./config/gatewayConfig": "./src/config/gatewayConfig.js",
+   
+    "./models/UserModel": "./src/models/UserModel.js",
+    "./models/DriverModel": "./src/models/DriverModel.js",
+    "./models/DriverDocumentModel": "./src/models/DriverDocumentModel.js",
+    "./models/CustomerModel": "./src/models/CustomerModel.js",
+    "./models/AddressModel": "./src/models/AddressModel.js",
+    "./models/TripModel": "./src/models/TripModel.js",
+    "./models/TripEventModel": "./src/models/TripEventModel.js",
+   
+    "./repositories/UserRepository": "./src/repositories/UserRepository.js",
+    "./repositories/PhoneAuthRepository": "./src/repositories/PhoneAuthRepository.js",
+    "./repositories/DriverRepository": "./src/repositories/DriverRepository.js",
+    "./repositories/DriverDocumentRepository": "./src/repositories/DriverDocumentRepository.js",
+    "./repositories/CustomerRepository": "./src/repositories/CustomerRepository.js",
+    "./repositories/AddressRepository": "./src/repositories/AddressRepository.js",
+    "./repositories/TripRepository": "./src/repositories/TripRepository.js",
+    "./repositories/TripEventRepository": "./src/repositories/TripEventRepository.js",
+    "./repositories/web/WebUserRepository": "./src/repositories/web/WebUserRepository.js",
+    "./repositories/web/WebAuthRepository": "./src/repositories/web/WebAuthRepository.js",
+    "./repositories/AdminAuthRepository": "./src/repositories/AdminAuthRepository.js",
+       
+    "./services/GoogleAuthService": "./src/services/GoogleAuthService.js",
+    "./services/PersistentStorageService": "./src/services/PersistentStorageService.js",
+    "./services/SupabaseStorageService": "./src/services/SupabaseStorageService.js",
+    "./services/TelemetrySocketService": "./src/services/TelemetrySocketService.js",
+    "./services/OutboxSyncService": "./src/services/OutboxSyncService.js",
+    "./services/web/WebUserService": "./src/services/web/WebUserService.js",
+    "./services/PushNotificationService": "./src/services/PushNotificationService.js",
+    
+    "./context/DriverRegistrationContext": "./src/context/DriverRegistrationContext.js",
+   
+    "./viewmodels/usePersistentStorageViewModel": "./src/viewmodels/usePersistentStorageViewModel.js",
+    "./viewmodels/useGoogleAuthViewModel": "./src/viewmodels/useGoogleAuthViewModel.js",
+    "./viewmodels/usePhoneAuthViewModel": "./src/viewmodels/usePhoneAuthViewModel.js",
+    "./viewmodels/useUserViewModel": "./src/viewmodels/useUserViewModel.js",
+    "./viewmodels/useDriverViewModel": "./src/viewmodels/useDriverViewModel.js",
+    "./viewmodels/useDriverDocumentViewModel": "./src/viewmodels/useDriverDocumentViewModel.js",
+    "./viewmodels/useCustomerViewModel": "./src/viewmodels/useCustomerViewModel.js",
+    "./viewmodels/useAddressViewModel": "./src/viewmodels/useAddressViewModel.js",
+    "./viewmodels/useTripFirestoreViewModel": "./src/viewmodels/useTripFirestoreViewModel.js",
+    "./viewmodels/useTripEventViewModel": "./src/viewmodels/useTripEventViewModel.js",
+    "./viewmodels/useTelemetryDiagnosticsStore": "./src/viewmodels/useTelemetryDiagnosticsStore.js",
+    "./viewmodels/useAdminAuthViewModel": "./src/viewmodels/useAdminAuthViewModel.js",
+    "./viewmodels/web/useAdminAuthViewModel": "./src/viewmodels/web/useAdminAuthViewModel.js",
+   
+    "./domain/KalmanFilter": "./src/domain/KalmanFilter.js",
+    "./domain/EtaCalculator": "./src/domain/EtaCalculator.js",
+   
+    "./hooks/usePushNotifications":"./src/hooks/usePushNotifications.js"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^3.2.1",
+    "expo-secure-store": "^58.0.4",
+    "firebase": "^13.5.1"
+  }
+}

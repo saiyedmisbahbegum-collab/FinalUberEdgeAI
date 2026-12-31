@@ -1,0 +1,289 @@
+.dashboard-main {
+  background-color: #fbf6e9;
+  min-height: 100vh;
+}
+
+.driver-content {
+  padding: 20px 24px;
+}
+
+/* Status Filter Tabs */
+.driver-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.driver-tab {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid #e2d5bc;
+  background: #fffdf8;
+  color: #4a3b25;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.driver-tab.active {
+  background: #433214;
+  color: #ffffff;
+  border-color: #433214;
+}
+
+.driver-error-banner {
+  background: #fadbd8;
+  color: #b03a2e;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+/* Driver Table Card */
+.driver-table-card {
+  background: #fffdf8;
+  border: 1px solid #eadfc8;
+  border-radius: 16px;
+  overflow: visible;
+  box-shadow: 0 2px 8px rgba(43, 33, 19, 0.04);
+}
+
+.driver-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.driver-table th {
+  padding: 14px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #7c6f5b;
+  background: #f8f1e1;
+  border-bottom: 1px solid #eadfc8;
+}
+
+.driver-table th:first-child {
+  border-top-left-radius: 16px;
+}
+
+.driver-table th:last-child {
+  border-top-right-radius: 16px;
+}
+
+.driver-table td {
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #2b2113;
+  border-bottom: 1px solid #f2ead8;
+}
+
+.driver-row-clickable {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.driver-row-clickable:hover {
+  background-color: #f8f2e4;
+}
+
+/* White Checkboxes */
+.driver-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  color-scheme: light;
+  width: 16px;
+  height: 16px;
+  background-color: #ffffff;
+  border: 1.5px solid #c9ba9e;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  margin: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.driver-checkbox:hover {
+  border-color: #433214;
+}
+
+.driver-checkbox::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  transform: scale(0);
+  transition: transform 0.12s ease-in-out;
+  background-color: #ffffff;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.driver-checkbox:checked {
+  background-color: #433214;
+  border-color: #433214;
+}
+
+.driver-checkbox:checked::before {
+  transform: scale(1);
+}
+
+/* Driver Avatar & Name */
+.driver-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.driver-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.driver-avatar-fallback {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #433214;
+  color: #fffdf8;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.driver-name {
+  font-weight: 600;
+}
+
+/* Status Pills */
+.status-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-approved {
+  background: #dff3e4;
+  color: #237a3b;
+}
+
+.status-in_progress {
+  background: #fbe7c6;
+  color: #b86b11;
+}
+
+.status-rejected {
+  background: #fadbd8;
+  color: #b03a2e;
+}
+
+/* 3-Dot Action Menu */
+.action-menu-wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.action-trigger-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #4a3b25;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.action-trigger-btn:hover {
+  background-color: #efe6d2;
+}
+
+.action-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 6px;
+  min-width: 160px;
+  background: #fffdf8;
+  border: 1px solid #e2d5bc;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(43, 33, 19, 0.12);
+  padding: 6px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.action-dropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #2b2113;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+}
+
+.action-dropdown button:hover {
+  background: #f5eedc;
+}
+
+.action-dropdown button.menu-approve {
+  color: #237a3b;
+}
+
+.action-dropdown button.menu-reject {
+  color: #b03a2e;
+}
+
+/* Table Footer & Pagination */
+.driver-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  font-size: 12px;
+  color: #7c6f5b;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pagination button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #e2d5bc;
+  background: #fffdf8;
+  color: #4a3b25;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #433214;
+  color: #ffffff;
+  border-color: #433214;
+}

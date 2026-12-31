@@ -1,0 +1,9 @@
+﻿serviceAccountKey.json
+.env
+*.env*
+node_modules/
+.expo/
+android/build/
+android/.gradle/
+*.apk
+migration-backup/
